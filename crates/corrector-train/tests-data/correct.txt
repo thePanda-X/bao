@@ -1,0 +1,61 @@
+# Correct text in many styles, which must come out unchanged. Never used to train or tune.
+Mañana te mando los documentos que faltan.
+¿Quedamos a las siete o prefieres más tarde?
+La verdad es que no me lo esperaba para nada.
+Jaja, sí, ya me lo habían contado.
+He subido los cambios a la rama de desarrollo.
+El deploy falló porque faltaba una variable de entorno.
+Aún no sé si podré ir, pero te aviso.
+Mi abuela hace la mejor tortilla del mundo.
+Tío, no te vas a creer lo que me ha pasado hoy.
+¿Has probado a reiniciar el router?
+Si llueve, nos quedamos en casa viendo una peli.
+Me han dicho que el feedback del cliente fue muy bueno.
+Ese restaurante está bien, aunque es un poco caro.
+Cuando termines, cierra la ventana y apaga la luz.
+No creo que sea buena idea hacerlo ahora.
+El agua está fría, pero se puede nadar.
+Las manos me huelen a ajo.
+Dijo que vendría, pero al final no vino.
+Necesito que revises el pull request antes del viernes.
+¡Qué ganas tengo de que lleguen las vacaciones!
+Te lo dije, no era tan difícil.
+El mapa que me diste no sirve para nada.
+Estos son los datos que pidió Lucía.
+Yo que tú, no lo haría.
+Ok, perfecto, lo vemos en la daily.
+Se me ha roto la pantalla del móvil.
+Hay gente que nunca aprende.
+Ha sido un placer trabajar contigo.
+El problema de este código es que nadie lo entiende.
+Quizá tengas razón, pero prefiero comprobarlo.
+I'll take a look at it first thing tomorrow.
+Sounds good, let me know when you're ready.
+The kids were asleep by the time we got home.
+Do we really need another meeting about this?
+She's been working there since 2019.
+Nah, I'm good, thanks though.
+It doesn't matter who broke it, let's just fix it.
+The update takes about ten minutes to install.
+I wish I had more time to read.
+Lol, that's exactly what he said.
+Her phone died, so she couldn't call us.
+Neither of them has replied yet.
+We could've won if we had started earlier.
+The data is stored in a Redis cache for an hour.
+Let's grab lunch when you're back in the office.
+My parents have lived in the same house for years.
+Is this the file you were looking for?
+You were right, the bug was in the parser.
+I'd rather stay home tonight, to be honest.
+Please find attached the invoice for March.
+The coffee here is terrible, but the view is great.
+Who's going to tell her?
+Fish and chips is my favourite meal.
+He said he'd be here by noon.
+There's nothing wrong with asking for help.
+The CI pipeline is green again.
+Gonna be late, sorry!
+What a beautiful day it is.
+I read that book twice last year.
+The team are playing better than ever.

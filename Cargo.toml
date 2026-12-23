@@ -1,0 +1,18 @@
+[workspace]
+resolver = "3"
+members = ["crates/corrector-core", "crates/corrector-app", "crates/corrector-e2e", "crates/corrector-train"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+publish = false
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+
+[profile.release]
+debug = "line-tables-only"
+
+# The core scans the dictionary, which is far too slow without optimisation.
+[profile.dev.package.corrector-core]
+opt-level = 3

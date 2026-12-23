@@ -1,0 +1,176 @@
+# Meant, then how people write it, separated by tabs.
+their	there	they're	theyre
+there	their	they're
+they're	their	there	theyre
+your	you're	youre
+you're	your	youre	ur
+its	it's
+it's	its
+to	too
+too	to
+then	than
+than	then
+have	of	has
+which	wich	witch
+whether	weather
+lose	loose
+where	were	wher
+were	where	was	we're
+we're	were
+a lot	alot
+of course	ofcourse
+as well	aswell
+each other	eachother
+at least	atleast
+in case	incase
+no one	noone
+because	becuase	cause	becouse
+probably	probly	prolly
+definitely	definately	definitly
+receive	recieve
+believe	beleive
+separate	seperate
+tomorrow	tomorow	tommorow
+until	untill
+really	realy
+friend	freind
+beginning	begining
+useful	usefull
+necessary	neccessary
+affect	effect
+effect	affect
+accept	except
+advice	advise
+know	no
+knew	new
+hear	here
+here	hear
+who's	whose
+whose	who's
+could	coud
+should	shoud	shold
+what	wat
+with	wiht	whit
+doesn't	don't	dont	doesnt
+don't	dont	doesn't
+didn't	didnt	didt
+haven't	havent	hasn't
+i'm	im
+i've	ive
+isn't	isnt	ain't
+hay	ahí	ay	ahi
+ahí	hay	ahi	ay
+hecho	echo
+echo	hecho
+ha	a
+a	ha
+he	e
+has	as	have
+haber	aver
+a ver	haber	aver
+va a	va
+haya	halla	valla
+vaya	valla	baya
+iba	iva
+hasta	asta
+había	habia	abia	avia
+hacer	acer	haser
+hice	hize	ice
+hizo	izo	iso
+hemos	emos
+han	an
+haberme	averme
+hola	ola
+hora	ora
+porque	porqué	xq
+por qué	porque	porqué
+por favor	porfavor
+es que	esque	eske
+o sea	osea	ósea
+a veces	aveces
+a la	ala
+a las	alas
+a lo	alo
+a mí	ami
+a ti	ati
+de el	del
+sobre todo	sobretodo
+en serio	enserio
+tal vez	talvez
+si no	sino
+sé que	seque
+no sé	nose
+también	tambien	tanbien
+saber	saver
+sabe	save
+ver	ber
+vez	ves	bes
+ves	vez
+bien	vien
+viene	biene
+muy	mui
+muchos	mucho
+mejor	megor
+hubo	uvo	hubieron
+estuve	estube
+estuvo	estubo
+tuve	tube
+tuvo	tubo
+voy	boy	voi
+vamos	bamos
+echar	hechar
+allí	alli	ayi
+allá	haya
+que	qué	k
+qué	que
+más	mas
+el	él
+él	el
+tú	tu
+tu	tú
+sí	si
+si	sí
+mí	mi
+mi	mí
+sé	se
+se	sé
+está	esta
+esta	está
+están	estan	estás
+esté	este
+dé	de
+cómo	como
+cuándo	cuando
+dónde	donde
+quién	quien
+cuál	cual
+cuánto	cuanto
+aún	aun
+llegó	llego
+pasó	paso
+hablé	hable
+quedó	quedo
+empezó	empezo	enpezo
+tuviera	tendría	tendria
+pudiera	podría	podria
+fuera	sería	seria
+hubiera	habría	habria
+dijiste	dijistes
+hiciste	hicistes
+viste	vistes
+haces	hases
+quiero	kiero	qiero
+was	were
+am	is
+are	is
+is	are
+went	go	goed
+did	do	done
+saw	seen
+bought	buyed
+lost	loose	lose
+wasn't	weren't
+weren't	wasn't
+supiera	sabría	sabria
+quisiera	querría
+hiciera	haría	haria

@@ -1,0 +1,92 @@
+# Typed || corrected. Written by hand before the tagger was trained. Used only to compare models, never to train or tune.
+buenas tardes, queria preguntar si el pedido llego ayer || Buenas tardes, quería preguntar si el pedido llegó ayer.
+mañana tengo examen y todavia no e estudiado nada || Mañana tengo examen y todavía no he estudiado nada.
+oye sabes a que hora empiesa la pelicula || Oye, ¿sabes a qué hora empieza la película?
+mi hermana se a comprado un coche nueva || Mi hermana se ha comprado un coche nuevo.
+no me acuerdo donde deje las llabes || No me acuerdo dónde dejé las llaves.
+tu crees que el va a venir a la fiesta || ¿Tú crees que él va a venir a la fiesta?
+las reuniones de los lunes es muy larga || Las reuniones de los lunes son muy largas.
+te mando el archibo en cuanto lo termine || Te mando el archivo en cuanto lo termine.
+hace mucho que no nos bemos, como estas || Hace mucho que no nos vemos, ¿cómo estás?
+el servidor esta caido desde esta mañana, alguien lo puede mirar || El servidor está caído desde esta mañana, ¿alguien lo puede mirar?
+gracias por tu ayuda, me a servido mucho || Gracias por tu ayuda, me ha servido mucho.
+e visto que as cambiado el diseño, me gusta mas asi || He visto que has cambiado el diseño, me gusta más así.
+cuando llegues a casa avisame por fabor || Cuando llegues a casa, avísame, por favor.
+los precios a subido mucho este año || Los precios han subido mucho este año.
+no entiendo por que no funciona el codigo || No entiendo por qué no funciona el código.
+si no te importa te llamo mas tarde || Si no te importa, te llamo más tarde.
+que bonito dia hace hoy! || ¡Qué bonito día hace hoy!
+hay que revisar la configuracion antes de subir los cambios || Hay que revisar la configuración antes de subir los cambios.
+creo que me e equivocado de direccion || Creo que me he equivocado de dirección.
+el cliente quiere una reunion el jueves, tu puedes || El cliente quiere una reunión el jueves, ¿tú puedes?
+ayer comi demasiado y hoy me duele el estomago || Ayer comí demasiado y hoy me duele el estómago.
+esa camisa te queda muy bien, donde la compraste || Esa camisa te queda muy bien, ¿dónde la compraste?
+estoy buscando un piso cerca del centro pero estan carisimos || Estoy buscando un piso cerca del centro, pero están carísimos.
+mis padres vive en un pueblo pequeño || Mis padres viven en un pueblo pequeño.
+la niña esta cansado y quiere irse a dormir || La niña está cansada y quiere irse a dormir.
+nos vemos alas ocho en la puerta || Nos vemos a las ocho en la puerta.
+voy ha llamar al medico para pedir cita || Voy a llamar al médico para pedir cita.
+el echo es que nadie sabia nada || El hecho es que nadie sabía nada.
+ojala que valla todo bien mañana || Ojalá que vaya todo bien mañana.
+me encantaria ir pero tengo mucho travajo || Me encantaría ir, pero tengo mucho trabajo.
+puedes pasarme el informe cuando lo tengas listo || ¿Puedes pasarme el informe cuando lo tengas listo?
+este problema no es facil pero lo vamos a solucionar || Este problema no es fácil, pero lo vamos a solucionar.
+estuve esperand oen la parada media hora || Estuve esperando en la parada media hora.
+dime s iquieres que te ayude con la mudanza || Dime si quieres que te ayude con la mudanza.
+lo siento, se me olvido contestarte ayer || Lo siento, se me olvidó contestarte ayer.
+aunque llueva vamos a ir a la montaña || Aunque llueva, vamos a ir a la montaña.
+no ay nada en la nevera, bamos a cenar fuera || No hay nada en la nevera, vamos a cenar fuera.
+el equipo a hecho un trabajo increible este mes || El equipo ha hecho un trabajo increíble este mes.
+cuanto cuesta el billete de tren a sevilla || ¿Cuánto cuesta el billete de tren a Sevilla?
+nadie me aviso de que la tienda estaba cerrado || Nadie me avisó de que la tienda estaba cerrada.
+las llaves esta encima de la mesa || Las llaves están encima de la mesa.
+yo tambien quiero apuntarme, todavia hay sitio || Yo también quiero apuntarme, ¿todavía hay sitio?
+es la mejor pelicula que e visto en años || Es la mejor película que he visto en años.
+nose que decirte la verdad || No sé qué decirte, la verdad.
+te e dicho mil veces que cierres la puerta || Te he dicho mil veces que cierres la puerta.
+la gente estan muy contentos con el cambio || La gente está muy contenta con el cambio.
+i cant find my keys, have you seen them || I can't find my keys, have you seen them?
+the meeting have been moved to thursday || The meeting has been moved to Thursday.
+we was waiting for you all morning || We were waiting for you all morning.
+can you send me teh report before friday || Can you send me the report before Friday?
+im not sure if this is teh right way to do it || I'm not sure if this is the right way to do it.
+he didnt went to work yesterday || He didn't go to work yesterday.
+theres too many people in here || There are too many people in here.
+my sister live in a small town near the coast || My sister lives in a small town near the coast.
+i should of called you earlier, sorry || I should have called you earlier, sorry.
+do you know were the station is || Do you know where the station is?
+the childs are playing in the garden || The children are playing in the garden.
+its been a long day and im realy tired || It's been a long day and I'm really tired.
+please let me know weather you can come || Please let me know whether you can come.
+the server crashed agian last nigth || The server crashed again last night.
+i am agree with you on this one || I agree with you on this one.
+she dont like coffee but she love tea || She doesn't like coffee, but she loves tea.
+thank you for you help with the move || Thank you for your help with the move.
+i have finish the first part of the task || I have finished the first part of the task.
+this are the files you asked for || These are the files you asked for.
+could you explain me how this works || Could you explain to me how this works?
+the new version is more faster than the old one || The new version is faster than the old one.
+we need to dicuss the budget befor the end of the month || We need to discuss the budget before the end of the month.
+its a shame that you couldnt make it || It's a shame that you couldn't make it.
+i didnt recieve any email form them || I didn't receive any email from them.
+everyone have there own opinion || Everyone has their own opinion.
+how much does cost the ticket || How much does the ticket cost?
+i will do it as son as i can || I will do it as soon as I can.
+the results is better then we expected || The results are better than we expected.
+wheres the best place to eat around here || Where's the best place to eat around here?
+i never seen anything like this before || I've never seen anything like this before.
+we are looking forward to see you || We are looking forward to seeing you.
+he told me that he will came tomorrow || He told me that he will come tomorrow.
+there is a lot of bugs in this release || There are a lot of bugs in this release.
+i think your right about the design || I think you're right about the design.
+if you have any question just ask me || If you have any questions, just ask me.
+that sound like a good idea to me || That sounds like a good idea to me.
+the dog hurt it's leg yesterday || The dog hurt its leg yesterday.
+sorry for the late reply, i was in a meting || Sorry for the late reply, I was in a meeting.
+me and my freind are going to teh cinema tonigth || Me and my friend are going to the cinema tonight.
+i forgot to atach the file, here it is || I forgot to attach the file, here it is.
+whats the plan for this weekend || What's the plan for this weekend?
+i need a advice about my career || I need some advice about my career.
+the peoples in the office are very nice || The people in the office are very nice.
+lets start witht he easy part || Let's start with the easy part.
+i ma going to be late, start without me || I am going to be late, start without me.
