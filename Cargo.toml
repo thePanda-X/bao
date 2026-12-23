@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/corrector-core", "crates/corrector-app", "crates/corrector-e2e", "crates/corrector-train"]
+members = ["crates/bao-core", "crates/bao-app", "crates/bao-e2e", "crates/bao-train"]
 
 [workspace.package]
 version = "0.2.0"
@@ -14,5 +14,5 @@ all = { level = "deny", priority = -1 }
 debug = "line-tables-only"
 
 # The core scans the dictionary, which is far too slow without optimisation.
-[profile.dev.package.corrector-core]
+[profile.dev.package.bao-core]
 opt-level = 3
